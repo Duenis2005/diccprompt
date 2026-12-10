@@ -1,4 +1,3 @@
-
 import { BrowserRouter } from "react-router";
 
 import { loadFromLocalStorage } from './store/index';
